@@ -13,12 +13,13 @@ interface PublicationCardProps {
     author: string;
     description: string;
     paper: string;
+    paperLabel?: string;
     code: string;
     slides?: string;
     summary?: string;
 }
 
-const publications = [
+const publications: PublicationCardProps[] = [
     {
         id: 1,
         summary: 'What if we don\'t start diffusion generation by sampling from a Gaussian distribution, but instead move along a learned manifold to optimize desired properties?',
@@ -64,9 +65,24 @@ const publications = [
         imageHeight: 1000,
         title: 'Assessing Neural Network Representations During Training Using Noise-resilient Diffusion Spectral Entropy',
         author: 'Danqi Liao*, Chen Liu*, Ben Christensen, Alexander Tong, Guillaume Huguet, Guy Wolf, Maximilian Nickel, Ian Adelstein, Smita Krishnaswamy',
-        description: 'Oral @ ICASSP 2024 | ICML TAG-ML 2023',
+        description: 'Oral @ CISS 2024 | ICML TAG-ML 2023',
         paper: 'https://arxiv.org/abs/2312.04823',
         code: 'https://github.com/ChenLiu-1996/DiffusionSpectralEntropy'
+    },
+        {
+        id: 9,
+        summary: 'Dispersion loss spreads out token embeddings that otherwise condense into narrow cones, improving small language models\' generalization without adding parameters.',
+        image: './dist/publications/dispersion-loss.png',
+        imageWidth: 2952,
+        imageHeight: 714,
+        imageViewBox: '0 0 720 714',
+        imageMask: { x: 55, y: 0, width: 65, height: 80 },
+        imageDescription: 'Dispersion loss pushes token embeddings apart on a sphere',
+        title: 'Dispersion Loss Counteracts Embedding Condensation and Improves Generalization in Small Language Models',
+        author: 'Chen Liu*, Xingzhi Sun*, Xi Xiao*, Alexandre Van Tassel*, Ke Xu, Kristof Reimann, Danqi Liao, Mark Gerstein, Tianyang Wang, Xiao Wang, Smita Krishnaswamy',
+        description: 'ICML 2026',
+        paper: 'https://arxiv.org/abs/2602.00217',
+        code: 'https://github.com/KrishnaswamyLab/LM-Dispersion'
     },
     {
         id: 5,
@@ -82,6 +98,19 @@ const publications = [
         description: 'LoG 2026 | MoML 2025',
         paper: 'https://arxiv.org/abs/2410.20317',
         code:  'https://github.com/KrishnaswamyLab/ProtSCAPE-Net'
+    },
+    {
+        id: 10,
+        summary: 'Neural FIM learns a continuous Fisher information metric from point-cloud data, enabling geometry-aware distances, geodesics, and single-cell trajectory inference.',
+        image: './dist/publications/neural-fim.png',
+        imageWidth: 521,
+        imageHeight: 265,
+        imageDescription: 'Paths on a sphere with and without the learned geometric metric',
+        title: 'Neural FIM: Bridging Statistical Manifolds and Generative Modeling through Fisher Geometry',
+        author: 'Yanlei Zhang, Guillaume Huguet, Edward De Brouwer, Danqi Liao, Oluwadamilola Fasina, Alexander Tong, Ricky T. Q. Chen, Guy Wolf, Maximilian Nickel, Ian Adelstein, Smita Krishnaswamy',
+        description: 'TechRxiv preprint, 2025 | ICML 2023',
+        paper: 'https://doi.org/10.36227/techrxiv.176105775.53383012/v1',
+        code: 'https://github.com/KrishnaswamyLab/NeuralFIM'
     },
     {
         id: 6,
@@ -124,7 +153,7 @@ const publications = [
     }
 ]
 
-const PublicationCard: React.FC<PublicationCardProps> = ({ id, image, imageWidth, imageHeight, stackedPanels, imageViewBox, imageMask, imageDescription, title, author, description, paper, code, slides, summary }) => {
+const PublicationCard: React.FC<PublicationCardProps> = ({ id, image, imageWidth, imageHeight, stackedPanels, imageViewBox, imageMask, imageDescription, title, author, description, paper, paperLabel = 'Paper', code, slides, summary }) => {
     return (
         <article className="publication-card" id={`publication-${id}`}>
             {image && (
@@ -161,7 +190,7 @@ const PublicationCard: React.FC<PublicationCardProps> = ({ id, image, imageWidth
 
                 <p className="italic">{description}</p>
                 <div className="publication-links">
-                    <a href={paper}>[Paper]</a>
+                    <a href={paper}>[{paperLabel}]</a>
                     {code.length > 0 && <a href={code}>[Code]</a>}
                     {slides && <a href={slides}>[Slides]</a>}
                 </div>
@@ -189,6 +218,7 @@ const PublicationList: React.FC = () => {
                         author={publication.author}
                         description={publication.description}
                         paper={publication.paper}
+                        paperLabel={publication.paperLabel}
                         code={publication.code}
                         slides={publication.slides}
                         summary={publication.summary}

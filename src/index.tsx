@@ -27,7 +27,7 @@ function App(): JSX.Element {
           <p>
             I am the co-founder of <a className="plain-link windmirror-link" href="https://windmirror.ai">WindMirror</a>, where we are building
             toward general cell understanding. The goal is to make biology a tractable
-            machine learning problem, starting with <a href="https://github.com/windmirrorai/nanomirrors">open infrastructure for AixBio models{' '}
+            machine learning problem, starting with <a href="https://windmirror.ai/nanomirrors">open infrastructure for AIxBio models{' '}
               <img className="inline-project-icon" src="./dist/nanomirrors.png" alt="" width="22" height="16" />
             </a>.
           </p>

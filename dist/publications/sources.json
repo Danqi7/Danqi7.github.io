@@ -1,5 +1,16 @@
 [
   {
+    "file": "dispersion-loss.png",
+    "source": "https://raw.githubusercontent.com/ChenLiu-1996/LM-Dispersion/main/assets/loss_illustration.png",
+    "figure": "Figure 6",
+    "thumbnail": "Dispersion loss panel with the panel letter hidden in the thumbnail. Full comparison figure available on click."
+  },
+  {
+    "file": "neural-fim.png",
+    "source": "https://raw.githubusercontent.com/KrishnaswamyLab/NeuralFIM/main/sphere.png",
+    "figure": "Geodesic paths on a sphere, from the official Neural FIM code repository"
+  },
+  {
     "file": "rnagenscape.png",
     "source": "https://arxiv.org/html/2510.24736v6/Figures/teaser.png",
     "figure": "Figure 1"

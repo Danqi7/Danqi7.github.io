@@ -83,15 +83,15 @@ body { margin: 0; background: #fff; color: #1f2937; }
 .publication-details { grid-column: 2; min-width: 0; }
 .publication-details .publication-authors { margin-bottom: 0; color: #4b5563; font-style: italic; }
 .publication-details p { margin-bottom: 0; }
-.publication-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 2px; }
-.academic-page .publication-links a { display: inline-flex; align-items: center; min-height: 24px; line-height: 1.2; color: #0d9488; font-weight: 600; }
-.academic-page .publication-links a:hover { color: #0f766e; text-decoration: underline; }
+.publication-links, .project-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 2px; }
+.academic-page .publication-links a,
+.academic-page .project-links a { display: inline-flex; align-items: center; min-height: 24px; line-height: 1.2; color: #0d9488; font-weight: 600; }
+.academic-page .publication-links a:hover,
+.academic-page .project-links a:hover { color: #0f766e; text-decoration: underline; }
 .publication-details .publication-summary { margin-top: 4px; padding: 15px 18px; border-radius: 7px; background: #f1f5f9; line-height: 1.45; }
 .creator-links { margin-bottom: 24px !important; }
 .project-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 40px; }
 .project-list p { margin: 6px 0 0; }
-.project-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 2px; }
-.project-links a { display: inline-flex; align-items: center; min-height: 24px; line-height: 1.2; }
 .section-note { color: #6b7280; }
 .course-list { list-style: none; padding: 0; }
 .course-list li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px; padding: 0; line-height: 1.2; }
