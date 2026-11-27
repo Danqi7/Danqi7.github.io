@@ -55,7 +55,7 @@ interface ContentProps {
 
 const Content: React.FC<ContentProps> = ({children}) => {
 return (
-    <div className="w-3/4 p-4 ml-4 ">
+    <div className="site-content">
     {children}
     </div>
 );
@@ -63,8 +63,8 @@ return (
 
 function App(): JSX.Element {
     return (
-        <div className="flex justify-center h-screen"> 
-        <div className="container max-w-4xl mx-auto p-4 flex rounded mb-10">
+        <div className="flex justify-center min-h-screen"> 
+        <div className="academic-page">
         <MyNavMenu />
         <Content>
             <BlogList />

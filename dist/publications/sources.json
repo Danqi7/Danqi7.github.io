@@ -1,0 +1,43 @@
+[
+  {
+    "file": "rnagenscape.png",
+    "source": "https://arxiv.org/html/2510.24736v6/Figures/teaser.png",
+    "figure": "Figure 1"
+  },
+  {
+    "file": "gaga.png",
+    "source": "https://arxiv.org/html/2410.12779v4/schematic.png",
+    "figure": "Figure 1"
+  },
+  {
+    "file": "diffkillr.png",
+    "source": "https://arxiv.org/html/2410.03058v2/figures/workflow.png",
+    "figure": "Figure 1"
+  },
+  {
+    "file": "dse-training.png",
+    "source": "https://arxiv.org/html/2312.04823v1/Figures/main_figure_DSE.png",
+    "figure": "Figure 6"
+  },
+  {
+    "file": "protscape.jpg",
+    "source": "https://arxiv.org/html/2410.20317v2/figs/ProtSCAPE_Schematic.jpg",
+    "figure": "Figure 1",
+    "thumbnail": "Upper protein\u2013encoder\u2013latent energy landscape\u2013decoder workflow; lower generation modes omitted from the thumbnail. Full figure available on click."
+  },
+  {
+    "file": "sentence-embeddings.png",
+    "source": "https://arxiv.org/html/2106.04791v1/scl.png",
+    "figure": "Figure 2"
+  },
+  {
+    "file": "masters-thesis.png",
+    "source": "User-provided screenshot, 2026-11-26",
+    "figure": "Selective Feature Aggregation model and module schematic"
+  },
+  {
+    "file": "doctoral-thesis.png",
+    "source": "User-provided screenshot, 2026-11-26",
+    "figure": "Diffusion versus manifold-constrained generation, illustrated with RNAGenScape"
+  }
+]
