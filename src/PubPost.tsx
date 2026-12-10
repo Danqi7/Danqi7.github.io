@@ -47,31 +47,7 @@ const publications: PublicationCardProps[] = [
     },
     {
         id: 3,
-        summary: 'DiffKillR tackles few-shot cell annotation in dense microscopy images by matching cells in diffeomorphism-invariant latent space and applying warping field transformations.',
-        image: './dist/publications/diffkillr.png',
-        imageWidth: 1200,
-        imageHeight: 1172,
-        title: 'DiffKillR: Killing and Recreating Diffeomorphisms for Cell Annotation in Dense Microscopy Images',
-        author: 'Chen Liu*, Danqi Liao*, Alejandro Parada-Mayorga*, Alejandro Ribeiro, Marcello DiStasio, Smita Krishnaswamy',
-        description: 'Oral @ ICASSP 2025',
-        paper: 'https://arxiv.org/abs/2410.03058',
-        code: 'https://github.com/KrishnaswamyLab/DiffKillR'
-    },
-    {
-        id: 4,
-        summary: 'Diffusion spectral entropy, defined based on diffusion geometry of the data, measures the structure of neural representations while remaining resilient to noise, helping track how representations evolve during training.',
-        image: './dist/publications/dse-training.png',
-        imageWidth: 1800,
-        imageHeight: 1000,
-        title: 'Assessing Neural Network Representations During Training Using Noise-resilient Diffusion Spectral Entropy',
-        author: 'Danqi Liao*, Chen Liu*, Ben Christensen, Alexander Tong, Guillaume Huguet, Guy Wolf, Maximilian Nickel, Ian Adelstein, Smita Krishnaswamy',
-        description: 'Oral @ CISS 2024 | ICML TAG-ML 2023',
-        paper: 'https://arxiv.org/abs/2312.04823',
-        code: 'https://github.com/ChenLiu-1996/DiffusionSpectralEntropy'
-    },
-        {
-        id: 9,
-        summary: 'Dispersion loss spreads out token embeddings that otherwise condense into narrow cones, improving small language models\' generalization without adding parameters.',
+        summary: 'Dispersion loss spreads out token embeddings that otherwise condense into narrow cones, improving small language models\' (s.t. Qwen3-0.6B) generalization without adding parameters.',
         image: './dist/publications/dispersion-loss.png',
         imageWidth: 2952,
         imageHeight: 714,
@@ -85,7 +61,32 @@ const publications: PublicationCardProps[] = [
         code: 'https://github.com/KrishnaswamyLab/LM-Dispersion'
     },
     {
+        id: 4,
+        summary: 'DiffKillR tackles few-shot cell annotation in dense microscopy images by matching cells in diffeomorphism-invariant latent space and applying warping field transformations.',
+        image: './dist/publications/diffkillr.png',
+        imageWidth: 1200,
+        imageHeight: 1172,
+        title: 'DiffKillR: Killing and Recreating Diffeomorphisms for Cell Annotation in Dense Microscopy Images',
+        author: 'Chen Liu*, Danqi Liao*, Alejandro Parada-Mayorga*, Alejandro Ribeiro, Marcello DiStasio, Smita Krishnaswamy',
+        description: 'Oral @ ICASSP 2025',
+        paper: 'https://arxiv.org/abs/2410.03058',
+        code: 'https://github.com/KrishnaswamyLab/DiffKillR'
+    },
+    {
         id: 5,
+        summary: 'Diffusion spectral entropy, defined based on diffusion geometry of the data, measures the structure of neural representations while remaining resilient to noise, helping track how representations evolve during training.',
+        image: './dist/publications/dse-training.png',
+        imageWidth: 1800,
+        imageHeight: 1000,
+        title: 'Assessing Neural Network Representations During Training Using Noise-resilient Diffusion Spectral Entropy',
+        author: 'Danqi Liao*, Chen Liu*, Ben Christensen, Alexander Tong, Guillaume Huguet, Guy Wolf, Maximilian Nickel, Ian Adelstein, Smita Krishnaswamy',
+        description: 'Oral @ CISS 2024 | ICML TAG-ML 2023',
+        paper: 'https://arxiv.org/abs/2312.04823',
+        code: 'https://github.com/ChenLiu-1996/DiffusionSpectralEntropy'
+    },
+
+    {
+        id: 6,
         summary: 'ProtScape learns a protein representation organized by molecular structure and energy, supporting ensemble generation, transition paths, and energy-guided exploration.',
         image: './dist/publications/protscape.jpg',
         imageWidth: 1200,
@@ -100,7 +101,7 @@ const publications: PublicationCardProps[] = [
         code:  'https://github.com/KrishnaswamyLab/ProtSCAPE-Net'
     },
     {
-        id: 10,
+        id: 7,
         summary: 'Neural FIM learns a continuous Fisher information metric from point-cloud data, enabling geometry-aware distances, geodesics, and single-cell trajectory inference.',
         image: './dist/publications/neural-fim.png',
         imageWidth: 521,
@@ -113,7 +114,7 @@ const publications: PublicationCardProps[] = [
         code: 'https://github.com/KrishnaswamyLab/NeuralFIM'
     },
     {
-        id: 6,
+        id: 8,
         summary: 'Supervised contrastive learning brings related sentences together and separates unrelated ones, improving sentence embeddings for similarity and transfer tasks.',
         image: './dist/publications/sentence-embeddings.png',
         imageWidth: 796,
@@ -125,7 +126,7 @@ const publications: PublicationCardProps[] = [
         code: 'https://github.com/Danqi7/584-final#sentence-embeddings-using-supervised-contrastive-learning'
     },
     {
-        id: 7,
+        id: 9,
         summary: 'A selective function dynamically computes attention over frames to produce contextualized frame features, improving video action localization.',
         image: './dist/publications/masters-thesis.png',
         imageWidth: 1520,
@@ -137,7 +138,7 @@ const publications: PublicationCardProps[] = [
         code: ''
     },
     {
-        id: 8,
+        id: 10,
         summary: 'High-dimensional data often exhibit rich geometric and topological structures that cannot be adequately captured by purely Euclidean assumptions. Geometry-Aware Modeling incorporates geometric priors into neural nets.',
         image: './dist/publications/doctoral-thesis.png',
         imageWidth: 1100,
