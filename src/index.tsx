@@ -26,7 +26,7 @@ function App(): JSX.Element {
           <h2 id="about-title">About me</h2>
           <p>
             I am the co-founder of <a className="plain-link windmirror-link" href="https://windmirror.ai">WindMirror</a>, where we are building
-            <a href="https://windmirror.ai/nanomirrors">open infra, environments, and benchmarks for scientific AI.
+            <a href="https://windmirror.ai/nanomirrors"> open infra, environments, and benchmarks for scientific AI
               <img className="inline-project-icon" src="./dist/nanomirrors.png" alt="" width="22" height="16" />
             </a>.
           </p>
